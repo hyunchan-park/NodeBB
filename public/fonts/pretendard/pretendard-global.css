@@ -1,0 +1,29 @@
+/*
+Pretendard Variable Font
+Copyright (c) 2021 Kil Hyung-jin, with Reserved Font Name Pretendard.
+https://github.com/orioncactus/pretendard
+*/
+
+@font-face {
+	font-family: 'Pretendard Variable';
+	font-weight: 45 920;
+	font-style: normal;
+	font-display: swap;
+	src: url('/assets/fonts/pretendard/woff2/PretendardVariable.woff2') format('woff2-variations');
+}
+
+/* 전역 폰트 적용 */
+* {
+	font-family: 'Pretendard Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif !important;
+}
+
+/* FontAwesome 아이콘은 폰트 제외 */
+.fa, .fas, .far, .fab, .fal, .fad, .fat, .fak, .fass,
+[class^="fa-"], [class*=" fa-"] {
+	font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands", "Font Awesome 6 Pro" !important;
+}
+
+body, html {
+	font-family: 'Pretendard Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif !important;
+}
+

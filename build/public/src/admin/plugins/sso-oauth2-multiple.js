@@ -1,0 +1,1 @@
+module.exports = require('../../../../../node_modules/nodebb-plugin-sso-oauth2-multiple/static/lib/admin.js');
